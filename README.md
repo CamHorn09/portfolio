@@ -1,7 +1,2 @@
 # portfolio
 
-/projects
-
-/assets
-
-/docs
