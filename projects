@@ -1,1 +1,9 @@
+# Lab 1 — Troubleshooting Methodology
 
+*Goal:* Practice the A+ flow: identify → theory → test → plan → verify → document.
+
+*Scenario:* PC powers on, fans spin, but shows No device connected
+
+
+- How long has this issue happened? Is the connection cable connected? Is the GPU on? 
+- Test: First look for the connector cable and reconect? Second open the case up and check to see if the if the GPU is on.
